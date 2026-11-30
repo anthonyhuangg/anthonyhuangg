@@ -1,9 +1,9 @@
-## Hi there, I'm Anthony! 👋
-I'm a casual academic and an Actuarial Studies & Computer Science student at UNSW, proficient in **Python, TypeScript and SQL**.
+<img src="climb.svg" alt="Anthony Huang's GitHub contributions from the last year drawn as a climbing wall, climbed by headlamp" width="840">
 
-### Favourite Projects
-- [ParkPilot](https://github.com/anthonyhuangg/ParkPilot) 🚗 → Smart parking mobile app with real-time navigation and live availability. 
-- [QuantFlow](https://github.com/anthonyhuangg/QuantFlow) 📈 → Low-latency market data engine for high-frequency order book streaming.
+Forward Deployed Engineer at **Lyra**, Sydney. Actuarial Studies and Computer Science at UNSW.
 
-When not coding, I like to run and boulder!
+**Stack:** Python, TypeScript, SQL, React, Next.js, PostgreSQL
 
+**Projects**
+- [QuantFlow](https://github.com/anthonyhuangg/QuantFlow): real-time order book streaming and visualisation (Python)
+- [ParkPilot](https://github.com/anthonyhuangg/ParkPilot): parking app with live availability and navigation (Python, TypeScript)
