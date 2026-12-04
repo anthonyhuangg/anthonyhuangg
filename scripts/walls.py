@@ -35,7 +35,7 @@ for w, week in enumerate(WEEKS):
         _last = m.month
 
 NAME = "Anthony Huang"
-ROLE = "Forward Deployed Engineer at Lyra, Sydney"
+ROLE = "Actuarial Studies and Computer Science at UNSW, Sydney"
 EDU = "Actuarial Studies and Computer Science, UNSW"
 STACK = ["Python", "TypeScript", "SQL", "React", "Next.js", "PostgreSQL"]
 CONTRIB_LINE = f"{TOTAL:,} contributions in the last year"
